@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  padding: 30px;
+}
+
+h1 {
+  color: #0066cc;
+  text-align: center;
+}
+
+#planetList {
+  list-style-type: none;
+  padding: 0;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+li {
+  background: white;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+li:hover {
+  background: #e6f3ff;
+  transition: 0.3s;
+}

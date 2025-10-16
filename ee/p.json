@@ -1,0 +1,7 @@
+[
+  { "name": "Меркурий", "radius": 2439, "distance": 57.9 },
+  { "name": "Венера", "radius": 6051, "distance": 108.2 },
+  { "name": "Земля", "radius": 6371, "distance": 149.6 },
+  { "name": "Марс", "radius": 3389, "distance": 227.9 },
+  { "name": "Юпитер", "radius": 69911, "distance": 778.5 }
+]
